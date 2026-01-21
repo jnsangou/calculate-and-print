@@ -1,8 +1,8 @@
 """
-Calculate and Print
-Jacques Nsangou
-01/20/2026
-This program calculates the perimeter of a polygon.
+File_NAME: calculate-and-print.py
+Author: Jacques Nsangou
+Date:20JAN2026
+PURPOSE: This program calculates the perimeter of a polygon.
 The perimeter is treated as the circumference of a circle
 and used to determine the radius of that circle.
 """
